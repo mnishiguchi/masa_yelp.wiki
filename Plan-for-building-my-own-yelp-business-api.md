@@ -14,14 +14,14 @@
 rails g model business yelp_uid name image_url url categories rating price phone display_phone coordinates location
 ```
 
-```
+```rb
 # Adjustment for data types
 coordinates: jsonb
 location: jsonb
 categories: array of jsonb
 ```
 
-```
+```rb
 # Simulating model creation
 Business = Class.new(OpenStruct)
 models = yelp_businesses.map do |business|
@@ -32,3 +32,7 @@ models = yelp_businesses.map do |business|
   Business.new(params)
 end
 ```
+
+## Review model
+- Fetch the reviews when fetching businesses
+- Upsert reviews when upserting businesses
