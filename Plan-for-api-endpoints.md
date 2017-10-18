@@ -23,7 +23,8 @@
 ## My API
 
 ```
-/businesses
+/businesses # all
+/businesses?price=2 # with some filters
 /businesses/:yelp_uid
 /businesses/:yelp_uid/reviews
 ```
