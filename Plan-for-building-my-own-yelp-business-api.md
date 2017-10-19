@@ -34,5 +34,17 @@ end
 ```
 
 ## Review model
-- Fetch the reviews when fetching businesses
-- Upsert reviews when upserting businesses
+- I am not going to make Review model.
+- I can fetch reviews from yelp on demand and process the json.
+
+```
+# Response from yelp
+- a hash with "reviews" key => array of reviews
+
+# Keys for each review hash
+url
+text
+rating:int
+user:json
+timeCreated
+```
