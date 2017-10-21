@@ -1,5 +1,3 @@
-TODO: Itemize required filters and define query string for each
-
 ## Geocode
 
 ```
@@ -23,6 +21,13 @@ Business.by_distance(origin: "white house, washington, dc")
 curl -X GET lvh.me:3000/v1/businesses \
   -d 'by_distance[latitude]=38.0877' \
   -d 'by_distance[longitude]=-77.0365'
+```
+
+```
+curl -X GET lvh.me:3000/v1/businesses \
+  -d 'within[distance]=30' \
+  -d 'within[latitude]=38.0877' \
+  -d 'within[longitude]=-77.0365'
 ```
 
 #### Find by radius
